@@ -1,1 +1,3 @@
-export const schemaTypes = []
+import {portfolioSchemaTypes} from './portfolio'
+
+export const schemaTypes = [...portfolioSchemaTypes]
